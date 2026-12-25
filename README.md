@@ -8,7 +8,9 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 - **Accueil** : ton chapitre, quoi faire ensuite, où tu es, ton argent, une fiche pour Jason et une pour Lucia avec leurs stats du jeu, et tous les onglets en un clic
 - **Carte** : Leonida 100, la page de **Nocteris**, intégrée avec son accord. Carte interactive, itinéraires, gros coups, 100 %, trophées, armes, véhicules et personnages ; ce que tu coches d'un côté se coche de l'autre, et la carte se coupe d'un clic pour les performances. Ce que ta sauvegarde valide y porte un ✓ vert et reste affiché
 - **Autour de moi** : l'appli lit ta position dans ta sauvegarde et liste ce qui reste près de toi, du plus proche au plus loin, avec une tournée toute prête
-- **Avancée du jeu** : l'appli lit ta sauvegarde du jeu sur ce PC, coche ce que tu as oublié et remplit les compteurs des 100 %. Elle montre aussi tes missions, tes trophées, ton argent avec combien garder pour la suite, et toutes les stats de Jason et de Lucia côte à côte. Elle ne la modifie jamais, ne décoche rien, et ça s'annule d'un clic. Les cases que la sauvegarde ne permet pas de vérifier portent la mention « à cocher toi-même ». Le dossier est trouvé tout seul (tu peux en choisir un autre) et la lecture se fait au lancement ou quand tu cliques
+- **Avancée du jeu** : l'appli lit ta sauvegarde du jeu sur ce PC, coche ce que tu as oublié et remplit les compteurs des 100 %. Elle montre aussi tes missions, tes trophées, ton argent avec combien garder pour la suite, et toutes les stats de Jason et de Lucia côte à côte. La lecture ne modifie pas ta sauvegarde, ne décoche rien, et ça s'annule d'un clic. Les cases que la sauvegarde ne permet pas de vérifier portent la mention « à cocher toi-même ». Le dossier est trouvé tout seul (tu peux en choisir un autre) et la lecture se fait au lancement, quand tu reviens sur l'appli ou quand tu cliques
+- **Filet de sécurité** : l'appli garde une copie de ta sauvegarde avant chaque mission de l'histoire. Si tu rates quelque chose, « Remettre » rend au jeu ta partie d'avant : jeu fermé, en 2 clics, et ta partie du moment est mise de côté
+- **Carte à côté** : en grande fenêtre, « Voir sur la carte » ouvre la Carte à droite de la page, et elle te suit d'un chapitre à l'autre
 - **Chapitres 1 à 5** : des étapes dans l'ordre des missions de l'histoire. Chaque case dit si c'est pendant une mission, dans une quête annexe, à ramasser ou à faire ; les infos sont à part, dans des cadres « À savoir » sans case. Avec le point de non-retour du chapitre, un encadré « À faire ensuite » et la préparation du braquage parfait au chapitre 3
 - **Missions** : les 91 missions de l'histoire à cocher, avec les fiches de **Nocteris** (objectif, conseil, choix)
 - **Par catégorie** : armes uniques, véhicules et garages, argent, objets et collections, missions, sauvegardes
@@ -25,14 +27,14 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 - **Faire la tournée** : ce qui te reste dans un chapitre, ou tes épinglés, dans l'ordre qui demande le moins de route. La carte t'emmène d'un arrêt à l'autre et coche les cases
 - **Profil criminel et fins** : les 5 profils, comment rester Professionnel, la liste à cocher pour la meilleure fin et toutes les fins (cachées, gros spoilers)
 - **Stats et Concentration** : les bonus permanents de Santé, Endurance et Concentration rangés par chapitre, salle de sport et entraînement, avec tes vrais niveaux lus dans ta sauvegarde
-- **Trophées** : les 55 trophées à cocher
+- **Trophées** : les 55 trophées à cocher, avec ce qu'il te manque en chiffres (« 34 sur 100 ») et les plus proches d'abord
 - **Styles et livres** : les magazines qui débloquent coiffures, barbes, maquillages et tatouages, et toutes les lectures
 - **Objectifs et notes** : tes propres buts à cocher et un bloc-notes
 - **Plusieurs parties** : une progression séparée par partie, et « Tout décocher » avec copie de sécurité
 - **Menu à ta façon** : glisse les onglets et les catégories où tu veux, cache ceux qui ne te servent pas, mets le menu à gauche ou à droite
 - **Modifications** : tout ce qui a changé dans l'appli, version par version, et chaque case corrigée avec l'avant et le maintenant
 - **Noms du jeu en français** : armes, voitures, missions et lieux, avec le nom anglais entre parenthèses
-- **Pratique** : cases à cocher, recherche (avec ou sans accents), éléments et notes perso, « Masquer ce qui est fait », étapes **épinglées** (une par une, ou tout un chapitre d'un clic) dans une petite fenêtre **toujours devant** le jeu, une **touche de ton choix** qui l'ouvre en jeu et relit ta sauvegarde, rappel avant de changer de chapitre, **Options** (couleurs, taille du texte…)
+- **Pratique** : cases à cocher, recherche (avec ou sans accents), éléments et notes perso, « Masquer ce qui est fait », étapes **épinglées** (une par une, ou tout un chapitre d'un clic) dans une petite fenêtre **toujours devant** le jeu, une **touche de ton choix** qui l'ouvre en jeu, même si l'appli est réduite, et relit ta sauvegarde, rappel avant de changer de chapitre, **Options** (couleurs, taille du texte…)
 
 ## 📥 Télécharger
 
@@ -45,7 +47,7 @@ Tout est en français, léger et hors ligne. Un seul fichier à télécharger : 
 ## 🧹 Désinstaller
 
 - **Paramètres de Windows › Applications installées › GTO GUIDE › Désinstaller**, ou dans l'appli : **Options › Installation**.
-- L'appli, ta progression, ta clé, les réglages, les raccourcis et l'entrée de Windows sont effacés. Tu peux choisir de garder une copie de ta progression sur le Bureau : elle est reprise si tu réinstalles.
+- L'appli, ta progression, ta clé, les réglages, les copies de ta sauvegarde, les raccourcis et l'entrée de Windows sont effacés. Ta partie dans le jeu ne change pas. Tu peux choisir de garder une copie de ta progression sur le Bureau : elle est reprise si tu réinstalles.
 - Tu avais une version sans installation ? Lance la nouvelle et clique sur **Installer** : ta progression et ta clé sont reprises, et les anciens fichiers sont rangés dans le dossier de l'appli.
 
 ## 🔑 Accès
@@ -60,7 +62,7 @@ Le guide est réservé aux amis de Mowglie34. Au premier lancement, un **code PC
 ## 🔒 Confidentialité
 
 - Aucune donnée personnelle n'est collectée. Ta progression reste sur ton PC (`donnees\guide-progression.json`, dans le dossier de l'appli).
-- Ta sauvegarde du jeu est lue sur ton PC, en lecture seule. Rien n'en sort.
+- Ta sauvegarde du jeu est lue sur ton PC, et les copies du filet de sécurité restent dans le dossier de l'appli. Rien n'en sort. L'appli n'écrit dans ta sauvegarde que si tu cliques sur « Remettre ».
 - Le code PC est une empreinte de l'identifiant de ton Windows : il ne contient rien de personnel. L'appli vérifie ton accès une fois, au démarrage, en lisant ce dépôt (sans Internet, elle tient 14 jours).
 - L'appli se connecte seulement à ce dépôt GitHub. Les liens vers les cartes et les guides s'ouvrent dans ton navigateur.
 
